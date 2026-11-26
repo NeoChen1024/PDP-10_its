@@ -416,7 +416,7 @@ $(ITSTAR):
 	$(MAKE) -C tools/itstar
 
 $(WRITETAPE):
-	$(MAKE) -C tools/tapeutils
+	$(MAKE) -C tools/tapeutils tapewrite
 
 $(MAGFRM) $(KLFEDR):
 	$(MAKE) -C tools/dasm
@@ -429,7 +429,7 @@ $(XGP11):
 	$(MAKE) -C tools/tv11 xgp11 CFLAGS=-O3
 
 $(PDP6):
-	$(MAKE) -C tools/pdp6/emu
+	$(MAKE) -C tools/pdp6/emu GCCFLAGS=-std=gnu17
 
 $(DATAPOINT):
 	$(MAKE) -C tools/vt05 dp3300
